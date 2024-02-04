@@ -1,4 +1,5 @@
 `#!/bin/bash`
+`Enhanced the script provided with ChatGPT`
 
 `# Check if the correct number of arguments are provided`
 `if [ "$#" -ne 3 ]; then`
