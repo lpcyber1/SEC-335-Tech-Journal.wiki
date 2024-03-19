@@ -52,4 +52,4 @@ select user_name, user_password FROM user;
 ``
 
 Reflection:
-Where the administrator really messed up was allowing anonymous sign-on to FTP, which is where we were allowed to upload the shell wage to run `cat /etc/passwd`. This lead to our ability of cracking the root password
+Where the administrator really messed up was allowing anonymous sign-on to FTP, which is where we were allowed to upload the shell wage to run `cat /etc/passwd`. This lead to our ability of cracking the root password. They should change the settings and create users to allow ftp intstead of allowing anonymous. 
