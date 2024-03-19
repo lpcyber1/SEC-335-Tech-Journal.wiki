@@ -24,6 +24,16 @@ Reverse shell file:
 
 Commands
 
+Uploading a file in ftp:
+
+`ftp 10.0.5.25
+
+`put`
+
+`local-file` is the file you are uploading from your computer
+
+`remote-file` is the name of the file after being uploaded will be on the remote server
+
 `sudo nmap -A 10.0.5.25`
 
 ```
