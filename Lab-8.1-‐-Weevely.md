@@ -30,4 +30,4 @@ you end up with a shell like this
 
 Reflection
 
-Weevely seems like a very good tool but I believe it would also be very easily detected by any sort of endpoint security applications when being used. As it is very interactive with the system and running commands like cat /etc/passwd would raise all sorts of red flags. But if going undetected isn't really your goal then it doesn't matter. But Weevely is a very resourceful for a remote shell to run various commands with. 
+Weevely seems like a very good tool but I believe it would also be very easily detected by any sort of endpoint security applications when being used. As it is very interactive with the system and running commands like cat /etc/passwd would raise all sorts of red flags. But if going undetected isn't really your goal then it doesn't matter. But Weevely is a very resourceful for a remote shell to run various commands with. I didn't really have any trouble with the syntax for weevely as it was very straight forward but determining what packet was weevely in wireshark is slightly troublesome. 
