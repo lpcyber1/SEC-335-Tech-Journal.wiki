@@ -8,3 +8,8 @@ What I did to turn off windows defender was not in powershell but rather I went 
 
 **Settings > Update & Security > Windows Security > Virus & Threat Protection and hit manage settings > Toggled `Real-Time protection` off**
 
+![image](https://github.com/lpcyber1/SEC-335-Tech-Journal/assets/90532149/b4becc42-4218-48b3-9399-274dd7e091e2)
+
+**Reflection**
+
+I didn't find anything too straining to figure out with this lab. The only part I got semi-stuck was figuring out which webshell or reverse shell I was going to use for deliverable 2. Other than that I felt the commands were fairly straight forward but this was a fun lab to do as I can see how simple it could be to get any form of access to a shell on a system. 
